@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2ee">
+  <title>Storyloom — Visual novel studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Storyloom home"><span class="brand-mark">✳</span><span>storyloom</span></a>
+      <div class="workspace-label">YOUR WORKSPACE <button class="icon-btn tiny" title="Workspace menu">⌄</button></div>
+      <button class="project-switch"><span class="project-icon">✦</span><span class="project-name">My stories</span><span class="switch-arrow">⌄</span></button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-item active"><span>▤</span> Story editor</button>
+        <button class="nav-item" id="library-nav"><span>▧</span> Asset library <span class="nav-count">8</span></button>
+      </nav>
+      <div class="sidebar-divider"></div>
+      <div class="side-section-head"><span>PROJECT</span><button class="icon-btn tiny" id="project-menu" title="Project options">···</button></div>
+      <button class="project-row"><span class="project-dot"></span><span>Moonlit Letters</span><span class="more">···</span></button>
+      <div class="side-section-head scenes-head"><span>SCENES <span class="scene-total" id="scene-count">4</span></span><button class="add-scene" id="add-scene" title="Add scene">＋</button></div>
+      <div class="scene-list" id="scene-list"></div>
+      <div class="sidebar-spacer"></div>
+      <div class="storage-card"><div class="storage-icon">☁</div><div><strong>All caught up</strong><small>Your story is saved locally</small></div><span class="online-dot"></span></div>
+      <button class="profile-row"><span class="avatar avatar-you">Y</span><span><strong>Your workspace</strong><small>Free plan</small></span><span class="switch-arrow">⌄</span></button>
+    </aside>
+
+    <main class="studio">
+      <header class="topbar">
+        <div class="breadcrumbs"><span>My stories</span><span class="crumb-slash">/</span><strong>Moonlit Letters</strong><span class="save-status"><i></i> Saved</span></div>
+        <div class="top-actions"><button class="top-icon" id="undo-btn" title="Undo">↶</button><button class="top-icon" id="redo-btn" title="Redo">↷</button><span class="top-separator"></span><button class="share-btn" id="share-btn">↗ <span>Share</span></button><button class="export-btn" id="export-btn"><span>⇩</span> Export</button></div>
+      </header>
+      <div class="editor-heading"><div><div class="eyebrow"><span class="eyebrow-star">✦</span> VISUAL NOVEL PROJECT</div><h1>Moonlit Letters <button class="rename-btn" id="rename-btn" title="Rename story">✎</button></h1><p>A little story about the things we almost say.</p></div><button class="preview-toggle" id="preview-mode"><span>▣</span> Preview mode <span class="toggle-track"><i></i></span></button></div>
+
+      <div class="workspace-grid">
+        <section class="stage-column" aria-label="Story preview">
+          <div class="panel-heading"><div><strong>Scene preview</strong><span class="live-pill"><i></i> LIVE</span></div><div class="preview-tools"><button class="tool-btn" id="fit-btn" title="Fit preview">⛶</button><button class="tool-btn" id="fullscreen-btn" title="Fullscreen preview">⛶</button></div></div>
+          <div class="game-frame" id="game-frame">
+            <div class="game-scene bg-station" id="game-scene">
+              <div class="scene-top"><span class="chapter-tag" id="chapter-tag">CHAPTER 01 <b>·</b> THE LAST TRAIN</span><button class="sound-btn" id="sound-btn" title="Toggle sound">♫</button></div>
+              <div class="moon"></div><div class="mountain mountain-back"></div><div class="mountain mountain-front"></div>
+              <div class="platform"></div><div class="station-sign"><span>月見駅</span><small>TSUKIMI STATION</small></div><div class="lamp lamp-one"><i></i></div><div class="lamp lamp-two"><i></i></div>
+              <div class="character-wrap" id="character-wrap"><div class="character-glow"></div><div class="character-art" id="character-art"><div class="hair"></div><div class="face"><i class="eye left"></i><i class="eye right"></i><i class="blush left"></i><i class="blush right"></i><i class="mouth"></i></div><div class="neck"></div><div class="body"></div><div class="coat"></div><div class="ribbon"></div></div></div>
+              <div class="scene-vignette"></div>
+              <div class="dialogue-box" id="dialogue-box"><div class="speaker-name" id="preview-speaker">Hana</div><p id="preview-dialogue">I thought I was the only one who came here when the world got too loud.</p><div class="dialogue-bottom"><span class="auto-indicator">AUTO <i></i></span><button class="continue-btn" id="continue-btn" aria-label="Continue dialogue">↓</button></div><div class="choice-overlay" id="choice-overlay"></div></div>
+            </div>
+          </div>
+          <div class="preview-caption"><span><i class="caption-dot"></i><span id="current-scene-label">Scene 01 · Platform at dusk</span></span><span id="line-counter">LINE 01 / 04</span></div>
+          <div class="transport"><button class="transport-btn" id="restart-btn" title="Restart preview">↺</button><button class="transport-btn" id="previous-btn" title="Previous line">◂</button><button class="play-btn" id="play-btn"><span>▶</span> Play test</button><button class="transport-btn" id="next-btn" title="Next line">▸</button><span class="transport-divider"></span><button class="transport-btn" id="volume-btn" title="Volume">◖</button><span class="transport-time" id="play-state">Ready to play</span><button class="transport-btn more-transport" title="More options">···</button></div>
+        </section>
+
+        <section class="script-column" aria-label="Story script editor">
+          <div class="panel-heading script-panel-heading"><div><strong>Story script</strong><span class="line-total" id="line-total">4 lines</span></div><button class="add-line-btn" id="add-line">＋ Add line</button></div>
+          <div class="script-scroll" id="script-scroll"><div class="script-list" id="script-list"></div><button class="insert-scene-btn" id="insert-scene">＋ Add a new line</button><div class="end-marker"><span></span><small>END OF SCENE</small><span></span></div></div>
+          <div class="script-footer"><span><span class="keyboard-key">⌘</span> <span class="keyboard-key">↵</span> to add a line</span><button id="script-help">Script tips <span>↗</span></button></div>
+        </section>
+
+        <aside class="inspector" aria-label="Scene properties">
+          <div class="inspector-tabs"><button class="inspector-tab active" data-tab="line">Line</button><button class="inspector-tab" data-tab="scene">Scene</button><button class="inspector-tab" data-tab="assets">Assets</button></div>
+          <div class="inspector-content" id="inspector-content">
+            <div class="inspector-title-row"><div><span class="field-label">EDITING LINE</span><h2 id="inspector-line-title">Line 01</h2></div><button class="more-button" id="line-menu">···</button></div>
+            <label class="field-label" for="speaker-input">CHARACTER</label>
+            <div class="select-wrap"><span class="avatar avatar-hana">H</span><select id="speaker-input"><option>Hana</option><option>Ren</option><option>Narration</option></select><span class="select-caret">⌄</span></div>
+            <div class="field-heading"><label class="field-label" for="dialogue-input">DIALOGUE</label><span class="char-count" id="char-count">0 / 280</span></div>
+            <textarea id="dialogue-input" maxlength="280" rows="5" placeholder="Write your dialogue..."></textarea>
+            <div class="field-heading choice-heading"><label class="field-label">CHOICES</label><button class="plain-add" id="add-choice">＋ Add choice</button></div>
+            <p class="field-hint">Let readers shape what happens next.</p>
+            <div id="choice-editor" class="choice-editor"></div>
+            <div class="inspector-divider"></div>
+            <div class="property-row"><div><span class="property-icon violet">◷</span><span><strong>Text speed</strong><small>How fast text appears</small></span></div><span class="property-value">Normal <i>⌄</i></span></div>
+            <div class="property-row"><div><span class="property-icon peach">♫</span><span><strong>Voice</strong><small>Character voiceover</small></span></div><button class="add-voice">＋ Add</button></div>
+            <div class="inspector-bottom"><button class="delete-line" id="delete-line">⌫ <span>Delete line</span></button><span>Changes save automatically</span></div>
+          </div>
+        </aside>
+      </div>
+      <footer class="bottom-bar"><span><span class="status-check">✓</span> All changes saved</span><span>Moonlit Letters <b>·</b> 4 scenes <b>·</b> 12 min read</span><button id="help-btn">Need a hand? <span>↗</span></button></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <input type="file" id="import-file" accept="application/json" hidden>
+  <script src="app.js"></script>
+</body>
+</html>
