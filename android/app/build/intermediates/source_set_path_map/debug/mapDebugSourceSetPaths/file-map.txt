@@ -1,0 +1,7 @@
+com.storyloom.app-pngs-0 /home/runner/work/PlayGround/PlayGround/android/app/build/generated/res/pngs/debug
+com.storyloom.app-resValues-1 /home/runner/work/PlayGround/PlayGround/android/app/build/generated/res/resValues/debug
+com.storyloom.app-packageDebugResources-2 /home/runner/work/PlayGround/PlayGround/android/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.storyloom.app-packageDebugResources-3 /home/runner/work/PlayGround/PlayGround/android/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.storyloom.app-debug-4 /home/runner/work/PlayGround/PlayGround/android/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.storyloom.app-debug-5 /home/runner/work/PlayGround/PlayGround/android/app/src/debug/res
+com.storyloom.app-main-6 /home/runner/work/PlayGround/PlayGround/android/app/src/main/res

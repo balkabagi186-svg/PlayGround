@@ -1,0 +1,55 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:2:1-9:12
+INJECTED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:2:1-9:12
+INJECTED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:2:1-9:12
+INJECTED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:2:1-9:12
+	package
+		INJECTED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:3:3-65
+	android:name
+		ADDED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:3:20-62
+application
+ADDED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:4:3-8:17
+INJECTED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:4:3-8:17
+	android:extractNativeLibs
+		INJECTED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml
+	android:label
+		ADDED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:4:43-68
+	android:allowBackup
+		ADDED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:4:16-42
+	android:theme
+		ADDED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:4:69-100
+activity#com.storyloom.app.MainActivity
+ADDED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:5:5-7:16
+	android:exported
+		ADDED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:5:44-67
+	android:configChanges
+		ADDED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:5:68-114
+	android:name
+		ADDED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:5:15-43
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:6:7-150
+action#android.intent.action.MAIN
+ADDED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:6:22-74
+	android:name
+		ADDED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:6:30-71
+category#android.intent.category.LAUNCHER
+ADDED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:6:74-134
+	android:name
+		ADDED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml:6:84-131
+uses-sdk
+INJECTED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml
+INJECTED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/runner/work/PlayGround/PlayGround/android/app/src/main/AndroidManifest.xml
